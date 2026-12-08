@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:18-alpine
+    container_name: pg-skyrim
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: dovahkiin
+      POSTGRES_PASSWORD: dragonborn
+      POSTGRES_DB: skyrim
+    ports:
+      - "5434:5432"
+    volumes:
+      - pg_data_skyrim:/var/lib/postgresql
+      - ./init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dovahkiin -d skyrim"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: pgadmin-skyrim
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: student@skyrim.com
+      PGADMIN_DEFAULT_PASSWORD: dragonborn
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+    ports:
+      - "5052:80"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - pgadmin_data_skyrim:/var/lib/pgadmin
+
+volumes:
+  pg_data_skyrim:
+  pgadmin_data_skyrim:
