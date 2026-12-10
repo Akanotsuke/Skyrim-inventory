@@ -3,3 +3,34 @@ PS C:\Users\Akanotsuke\desktop\skyrim-inventory python -m uvicorn main:app --rel
 PS C:\Users\Akanotsuke\desktop\skyrim-inventory\skyrim-ui> npm run dev     npm run dev запуск реакта Вы почти у цели! Вы зашли в корневую папку проекта (skyrim-inventory), но файл package.json (сердце вашего React-приложения) находится на один уровень глубже, внутри папки skyrim-ui.
 
 ollama run llama3.2 запуск олламы ии
+
+
+PS C:\Users\Akanotsuke\Desktop\Skyrim-inventory> git add .
+>> git commit -m "Added AI integration with Ollama for generating item lore"
+>> git push
+[main 3ee2cbc] Added AI integration with Ollama for generating item lore
+ 4 files changed, 131 insertions(+), 69 deletions(-)
+ create mode 100644 "\320\232\320\276\320\274\320\260\320\275\320\264\320\260.txt"
+To https://github.com/Akanotsuke/Skyrim-inventory.git
+ ! [rejected]        main -> main (non-fast-forward)
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\Akanotsuke\Desktop\Skyrim-inventory> git pull origin main
+From https://github.com/Akanotsuke/Skyrim-inventory
+ * branch            main       -> FETCH_HEAD
+Merge made by the 'ort' strategy.
+ README.md | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+PS C:\Users\Akanotsuke\Desktop\Skyrim-inventory> git push
+Enumerating objects: 25, done.
+Counting objects: 100% (19/19), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (10/10), done.
+Writing objects: 100% (11/11), 6.64 KiB | 2.21 MiB/s, done.
+Total 11 (delta 4), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), completed with 3 local objects.
+To https://github.com/Akanotsuke/Skyrim-inventory.git
+   e2953cd..4900930  main -> main
+PS C:\Users\Akanotsuke\Desktop\Skyrim-inventory> Гитовская загрузка-перегрузка
