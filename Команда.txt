@@ -1,0 +1,5 @@
+PS C:\Users\Akanotsuke\desktop\skyrim-inventory python -m uvicorn main:app --reload --port 8001  запуск приложения именно отсюда где всё лежит
+
+PS C:\Users\Akanotsuke\desktop\skyrim-inventory\skyrim-ui> npm run dev     npm run dev запуск реакта Вы почти у цели! Вы зашли в корневую папку проекта (skyrim-inventory), но файл package.json (сердце вашего React-приложения) находится на один уровень глубже, внутри папки skyrim-ui.
+
+ollama run llama3.2 запуск олламы ии
